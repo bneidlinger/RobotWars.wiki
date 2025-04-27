@@ -4,16 +4,16 @@ Welcome to the Robot Wars wiki! This guide will help you understand, set up, and
 
 ## Table of Contents
 
-- [[Overview](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#overview)](#overview)
-- [[Features](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#features)](#features)
-- [[Technology Stack](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#technology-stack)](#technology-stack)
-- [[System Architecture](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#system-architecture)](#system-architecture)
-- [[Getting Started](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#getting-started)](#getting-started)
-- [[Game Mechanics](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#game-mechanics)](#game-mechanics)
-- [[Robot API Reference](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#robot-api-reference)](#robot-api-reference)
-- [[Deployment Guide](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#deployment-guide)](#deployment-guide)
-- [[Contributing](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#contributing)](#contributing)
-- [[Future Roadmap](https://claude.ai/chat/45fd6a97-7900-45ea-b3b7-a02efbd79f6b#future-roadmap)](#future-roadmap)
+- [[Overview]](#overview)
+- [[Features]](#features)
+- [[Technology Stack]](#technology-stack)
+- [[System Architecture]](#system-architecture)
+- [[Getting Started]](#getting-started)
+- [[Game Mechanics]](#game-mechanics)
+- [[Robot API Reference]](#robot-api-reference)
+- [[Deployment Guide]](#deployment-guide)
+- [[Contributing]](#contributing)
+- [[Future Roadmap]](#future-roadmap)
 
 ## Overview
 
